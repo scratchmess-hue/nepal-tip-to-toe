@@ -1,0 +1,353 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T15:54:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "way",
+  "id": 136086033,
+  "center": {
+    "lat": 28.5075710,
+    "lon": 80.7102481
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "Dudhwa National Park",
+    "name:en": "Dudhwa National Park",
+    "name:hi": "दुधवा राष्ट्रीय उद्यान",
+    "wikidata": "Q253455",
+    "wikipedia": "hi:दुधवा राष्ट्रीय उद्यान"
+  }
+},
+{
+  "type": "way",
+  "id": 294497219,
+  "center": {
+    "lat": 29.3704843,
+    "lon": 81.1107903
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "खप्तड राष्ट्रिय निकुञ्‍ज",
+    "name:de": "Khaptad-Nationalpark",
+    "name:ne": "खप्तड राष्ट्रिय निकुन्ज",
+    "start_date": "1984",
+    "wikidata": "Q2625399",
+    "wikipedia": "en:Khaptad National Park"
+  }
+},
+{
+  "type": "way",
+  "id": 1124634291,
+  "center": {
+    "lat": 28.1571164,
+    "lon": 81.9272060
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "बाँके राष्ट्रिय निकुञ्‍ज",
+    "name:en": "Banke National Park",
+    "name:ne": "बाँके राष्ट्रिय निकुञ्‍ज",
+    "name:zh": "班克国家森林公园",
+    "protect_class": "2",
+    "start_date": "2010"
+  }
+},
+{
+  "type": "relation",
+  "id": 1268964,
+  "center": {
+    "lat": 28.1741330,
+    "lon": 85.5410787
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "लाङ्टाङ् राष्ट्रिय निकुञ्‍ज",
+    "name:de": "Langtang-Nationalpark",
+    "name:en": "Langtang National Park",
+    "name:ne": "लाङ्टाङ् राष्ट्रिय निकुञ्‍ज",
+    "name:zh": "蓝塘国家公园",
+    "protect_class": "2",
+    "type": "boundary",
+    "wikidata": "Q4351267"
+  }
+},
+{
+  "type": "relation",
+  "id": 2640059,
+  "center": {
+    "lat": 27.4067153,
+    "lon": 84.1200742
+  },
+  "tags": {
+    "boundary": "national_park",
+    "leisure": "nature_reserve",
+    "name": "Valmiki National park",
+    "name:cs": "národní park Valmiki",
+    "protect_class": "2",
+    "type": "boundary",
+    "wikidata": "Q2428291",
+    "wikipedia": "en:Valmiki National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 3531450,
+  "center": {
+    "lat": 27.9424115,
+    "lon": 86.7472355
+  },
+  "tags": {
+    "boundary": "national_park",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "leisure": "nature_reserve",
+    "name": "सगरमाथा राष्ट्रिय निकुञ्ज",
+    "name:cs": "národní park Ságarmátha",
+    "name:de": "Sagarmatha-Nationalpark",
+    "name:en": "Sagarmatha National Park",
+    "name:fi": "Sagarmāthān kansallispuisto",
+    "name:it": "Parco nazionale di Sagarmatha",
+    "name:ja": "サガルマータ国立公園",
+    "name:ne": "सगरमाथा राष्ट्रिय निकुञ्ज",
+    "name:ru": "национальный парк Сагарматха",
+    "name:zh": "萨加玛塔国家公园",
+    "protect_class": "2",
+    "ref:whc": "120",
+    "sorting_name:cs": "Ságarmátha",
+    "type": "boundary",
+    "whc:criteria": "vii",
+    "wikidata": "Q2211959",
+    "wikipedia": "en:Sagarmatha National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 3895850,
+  "center": {
+    "lat": 27.6558377,
+    "lon": 88.3344989
+  },
+  "tags": {
+    "boundary": "national_park",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "leisure": "nature_reserve",
+    "name": "Khangchendzonga National Park",
+    "name:bn": "কাঞ্চনজঙ্ঘা জাতীয় উদ্যান",
+    "name:de": "Kangchendzönga-Nationalpark",
+    "name:es": "Parque nacional de Khangchendzonga",
+    "name:fa": "پارک ملی کانگچنجونگا",
+    "name:fi": "Khangchendzongan kansallispuisto",
+    "name:fr": "Parc national de Khangchendzonga",
+    "name:hi": "कंचनजंगा राष्ट्रीय उद्यान",
+    "name:hr": "Nacionalni park Khangchendzonga",
+    "name:it": "Parco nazionale di Khangchendzonga",
+    "name:ka": "კანჩენჯანგის ეროვნული პარკი",
+    "name:lt": "Kančendžangos nacionalinis parkas",
+    "name:ml": "കാഞ്ചൻജംഗ ദേശീയോദ്യാനം",
+    "name:ne": "कञ्चनजङ्घा राष्ट्रिय निकुञ्ज",
+    "name:nl": "Nationaal park Khangchendzonga",
+    "name:nn": "Kantjendjunga nasjonalpark",
+    "name:pa": "ਕੰਚਨਜੰਗਾ ਰਾਸ਼ਟਰੀ ਪਾਰਕ",
+    "name:pt": "Parque Nacional de Khangchendzonga",
+    "name:ru": "Канченджанга (национальный парк)",
+    "name:ta": "கஞ்சன்சுங்கா தேசியப் பூங்கா",
+    "name:uk": "Національний парк Канченджанґа",
+    "name:ur": "کنگچنجنگا نیشنل پارک",
+    "name:vi": "Vườn quốc gia Khangchendzonga",
+    "name:zh": "干城章嘉国家公园",
+    "protect_class": "2",
+    "ref:whc": "1513",
+    "source": "http://whc.unesco.org/fr/list/1513/multiple=1&unique_number=2105",
+    "type": "boundary",
+    "whc:criteria": "(iii)(vi)(vii)(x)",
+    "whc:inscription_date": "2016",
+    "wikidata": "Q2605019",
+    "wikipedia": "en:Khangchendzonga National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 4464442,
+  "center": {
+    "lat": 29.3727745,
+    "lon": 82.8273547
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "शे-फोकसुण्डो राष्ट्रिय निकुञ्‍ज",
+    "name:en": "Shey Phoksundo National Park",
+    "name:ne": "शे-फोकसुण्डो राष्ट्रिय निकुन्ज",
+    "name:zh": "希-佛克桑多国家公园",
+    "start_date": "1984",
+    "type": "multipolygon",
+    "wikidata": "Q3236458",
+    "wikipedia": "en:Shey Phoksundo National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 4467188,
+  "center": {
+    "lat": 29.4955960,
+    "lon": 82.0772629
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "रारा राष्ट्रिय निकुञ्‍ज",
+    "name:en": "Rara National Park",
+    "name:ne": "रारा राष्ट्रिय निकुञ्‍ज",
+    "name:zh": "拉拉国家公园",
+    "start_date": "1976",
+    "type": "boundary",
+    "wikidata": "Q3505873"
+  }
+},
+{
+  "type": "relation",
+  "id": 4815272,
+  "center": {
+    "lat": 27.3992446,
+    "lon": 84.8232211
+  },
+  "tags": {
+    "boundary": "national_park",
+    "int_name": "Parsa National Park",
+    "leisure": "nature_reserve",
+    "name": "पर्सा राष्ट्रिय निकुञ्‍ज",
+    "name:en": "Parsa National Park",
+    "name:fa": "پارک ملی پَرسا",
+    "name:ne": "पर्सा राष्ट्रिय निकुञ्‍ज",
+    "name:ur": "پَرسا قومی پارک",
+    "name:zh": "帕萨国家公园",
+    "protect_class": "2",
+    "start_date": "2012",
+    "type": "boundary",
+    "wikidata": "Q4351857",
+    "wikipedia": "ne:पर्सा राष्ट्रिय निकुञ्ज"
+  }
+},
+{
+  "type": "relation",
+  "id": 4860664,
+  "center": {
+    "lat": 27.7950608,
+    "lon": 85.3798214
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "शिवपुरी नागार्जुन राष्ट्रिय निकुञ्‍ज",
+    "name:en": "ShivaPuri Nagarjuna National Park",
+    "name:ne": "शिवपुरी नागार्जुन राष्ट्रिय निकुञ्ज",
+    "protect_class": "2",
+    "source": "Bing",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 6083166,
+  "center": {
+    "lat": 27.5170510,
+    "lon": 84.3082115
+  },
+  "tags": {
+    "boundary": "national_park",
+    "description": "Nawalparasi part",
+    "heritage": "1",
+    "heritage:operator": "whc",
+    "int_name": "Chitwan National Park",
+    "name": "चितवन राष्ट्रिय निकुञ्‍ज",
+    "name:cs": "národní park Čitvan",
+    "name:en": "Chitwan National Park",
+    "name:fa": "پارک ملی چیتوان",
+    "name:it": "Parco nazionale di Chitwan",
+    "name:ne": "चितवन राष्ट्रिय निकुञ्‍ज",
+    "name:ur": "چتوان قومی پارک",
+    "name:zh": "奇特旺国家公园",
+    "protect_class": "2",
+    "ref:whc": "284",
+    "sorting_name:cs": "Čitvan",
+    "type": "boundary",
+    "whc:criteria": "vii, ix, x (natural)",
+    "wikidata": "Q1075023",
+    "wikipedia": "en:Chitwan National Park"
+  }
+},
+{
+  "type": "relation",
+  "id": 9258262,
+  "center": {
+    "lat": 27.1251911,
+    "lon": 88.0339868
+  },
+  "tags": {
+    "boundary": "national_park",
+    "leisure": "nature_reserve",
+    "name": "Singalila National Park",
+    "name:zh": "辛加利拉国家公园",
+    "protect_class": "2",
+    "type": "boundary",
+    "wikidata": "Q2985193"
+  }
+},
+{
+  "type": "relation",
+  "id": 10458351,
+  "center": {
+    "lat": 28.8936358,
+    "lon": 80.2411619
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "शुक्लाफाँट राष्ट्रिय निकुञ्‍ज",
+    "name:en": "Shukla Phanta National Park",
+    "name:ne": "शुक्लाफाँट राष्ट्रिय निकुञ्‍ज",
+    "protect_class": "2",
+    "start_date": "1976",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 15046364,
+  "center": {
+    "lat": 27.7568787,
+    "lon": 87.1129988
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "मकालु बरुण राष्ट्रिय निकुञ्ज",
+    "name:en": "Makalu Barun National Park",
+    "name:ne": "मकालु बरुण राष्ट्रिय निकुञ्‍ज",
+    "name:zh": "卡鲁巴润国家公园",
+    "protect_class": "2",
+    "type": "boundary"
+  }
+},
+{
+  "type": "relation",
+  "id": 21916672,
+  "center": {
+    "lat": 28.4806468,
+    "lon": 81.4562044
+  },
+  "tags": {
+    "boundary": "national_park",
+    "name": "बर्दिया राष्ट्रिय निकुञ्‍ज",
+    "name:en": "Bardiya National Park",
+    "name:ne": "बर्दिया राष्ट्रिय निकुञ्‍ज",
+    "name:zh": "巴尔迪亚皇家野生动植物保护区",
+    "protect_class": "2",
+    "start_date": "1988",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

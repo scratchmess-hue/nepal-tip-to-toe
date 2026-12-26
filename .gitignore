@@ -1,0 +1,40 @@
+# Local build artifacts & caches
+.local_build/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+.gradle/
+**/build/
+local.properties
+
+# Downloaded SDK binary caches & keystores (NEVER commit signing keys!)
+android-app/.deps/
+android-app/*.keystore
+android-app/*.jks
+*.keystore
+*.jks
+
+# Large raw geospatial downloads (reproducible via data-pipeline/fetch_nepal_sources.sh)
+data-pipeline/work/
+*.gtx
+data-pipeline/inputs/osm/*.osm.pbf
+data-pipeline/inputs/osm/*.md5
+data-pipeline/inputs/dem/*.tif
+data-pipeline/inputs/admin/*.zip
+data-pipeline/output/*.pmtiles
+data-pipeline/output/*.mbtiles
+data-pipeline/output/*.db
+data-pipeline/output/*.geojson
+data-pipeline/output/packs/
+data-pipeline/output/routing/
+
+# Keep compact compiled artifacts & Sprint 1 inputs tracked
+!data-pipeline/inputs/Nepal_Tip_to_Toe_Sprint1.geojson
+!data-pipeline/inputs/Nepal_Tip_to_Toe_Sprint1.kml
+!data-pipeline/output/build_report.json
+!data-pipeline/output/manifest.json
+!data-pipeline/output/egm96_nepal_benchmarks.json
+
+# Built release APKs live in GitHub Releases, not raw git history
+dist/*.apk

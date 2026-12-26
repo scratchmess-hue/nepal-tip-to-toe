@@ -1,0 +1,42 @@
+{
+  "build_utc": "2026-12-25T15:58:15Z",
+  "shapely_available": false,
+  "total_valid_features": 2269,
+  "total_rejected_features": 0,
+  "rejected_sample": [],
+  "counts_by_layer": {
+    "L01": 763,
+    "L02": 1208,
+    "L04": 9,
+    "L05": 143,
+    "L06": 32,
+    "L07": 74,
+    "L09": 36,
+    "L10": 4
+  },
+  "counts_by_source": {
+    "OPEN_KNOWLEDGE_NEPAL_GEOBOUNDARIES_ADM3_2020": 777,
+    "OSM_OVERPASS_NEPAL": 1397,
+    "SURVEY_DEPT_NEPAL_GEOBOUNDARIES_2020": 7,
+    "USER_SPRINT1_GEOJSON": 18,
+    "USGS_FDSN_NEPAL_M55": 70
+  },
+  "routing_graph": {
+    "nodes": 9,
+    "edges": 16
+  },
+  "artifacts": {
+    "nepal_master.db": {
+      "size_bytes": 1990656,
+      "sha256": "26645f59ac50aad008bef2bd891ec39c9be3a4e0ee00be433c643180067ad987"
+    },
+    "nepal_master_layers.geojson": {
+      "size_bytes": 2138222,
+      "sha256": "6aee7b4847627c4ecd42edcec841522569344643fc218fd60df5e83b8381477f"
+    },
+    "nepal_admin_overlay.geojson": {
+      "size_bytes": 32975,
+      "sha256": "215cb3b1654197699e4a27f7426e4f018bd8994a6fa507170f6bf07281882ab6"
+    }
+  }
+}

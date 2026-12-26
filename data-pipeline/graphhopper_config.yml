@@ -1,0 +1,81 @@
+# GraphHopper 11.x Configuration for Nepal Tip-to-Toe Offline Routing
+# Three elevation-aware profiles:
+#   1. trek_foot       : Himalayan trekking trails, elevation-penalized ascent/descent, avoids impassable cliffs/SAC T6
+#   2. offroad_4x4     : Mountain jeep corridors, seasonal tracks, gravel/unpaved passes
+#   3. highway_vehicle : Strategic Road Network (East-West, Mid-Hill, North-South corridors)
+
+graphhopper:
+  datareader.file: inputs/osm/nepal-latest.osm.pbf
+  graph.location: output/routing/nepal-gh
+  graph.encoded_values: road_class,road_environment,surface,track_type,sac_scale,foot_access,car_access,max_speed,average_slope,max_slope
+  graph.elevation.provider: srtm
+  graph.elevation.cache_dir: work/gh-elevation-cache
+  graph.elevation.dataaccess: MMAP
+  graph.elevation.interpolate: bilinear
+  prepare.min_network_size: 200
+  prepare.subnetworks.threads: 4
+
+  profiles:
+    - name: trek_foot
+      weighting: custom
+      custom_model:
+        distance_influence: 15
+        priority:
+          - if: "!foot_access"
+            multiply_by: 0
+          - if: "sac_scale == DEMANDING_ALPINE_HIKING || sac_scale == DIFFICULT_ALPINE_HIKING"
+            multiply_by: 0.15
+          - if: "road_class == MOTORWAY || road_class == TRUNK"
+            multiply_by: 0.2
+          - if: "road_class == FOOTWAY || road_class == PATH || road_class == TRACK"
+            multiply_by: 1.2
+        speed:
+          - if: "true"
+            limit_to: 4.5
+          - if: "average_slope > 15"
+            multiply_by: 0.45
+          - if: "average_slope > 8"
+            multiply_by: 0.70
+          - if: "average_slope < -15"
+            multiply_by: 0.65
+
+    - name: offroad_4x4
+      weighting: custom
+      custom_model:
+        distance_influence: 60
+        priority:
+          - if: "!car_access && road_class != TRACK"
+            multiply_by: 0
+          - if: "track_type == GRADE5"
+            multiply_by: 0.4
+          - if: "max_slope > 22"
+            multiply_by: 0.3
+        speed:
+          - if: "true"
+            limit_to: 55
+          - if: "surface == GRAVEL || surface == DIRT || surface == UNPAVED"
+            limit_to: 25
+          - if: "road_class == TRACK"
+            limit_to: 18
+
+    - name: highway_vehicle
+      weighting: custom
+      custom_model:
+        distance_influence: 70
+        priority:
+          - if: "!car_access"
+            multiply_by: 0
+          - if: "road_class == TRACK || road_class == PATH"
+            multiply_by: 0
+        speed:
+          - if: "true"
+            limit_to: 80
+          - if: "road_class == PRIMARY || road_class == TRUNK"
+            limit_to: 65
+          - if: "road_class == SECONDARY || road_class == TERTIARY"
+            limit_to: 45
+
+  profiles_ch:
+    - profile: trek_foot
+    - profile: offroad_4x4
+    - profile: highway_vehicle

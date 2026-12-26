@@ -1,0 +1,42 @@
+name: Nepal Tip-to-Toe CI (GIS Pipeline + Android Core-Geo & APK)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  data-pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install pipeline Python test dependencies
+        run: pip install pytest jsonschema
+      - name: Run GIS Data Pipeline Validator & Pytest Suite
+        working-directory: data-pipeline
+        run: |
+          python3 build_nepal_layers.py --inputs inputs --output output
+          python3 generate_manifest.py --output output
+          pytest -v tests/test_pipeline.py
+
+  android-core-geo-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.13"
+      - name: Run core-geo JUnit 5 Unit Tests
+        working-directory: android-app
+        run: gradle :core-geo:test --stacktrace
+      - name: Assemble Debug APK (MapLibre Native + Compose)
+        working-directory: android-app
+        run: gradle :app:assembleDebug --stacktrace

@@ -1,0 +1,329 @@
+{
+  "type": "FeatureCollection",
+  "name": "Nepal_Tip_to_Toe_Sprint1",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.45, 27.5065, 105]
+      },
+      "properties": {
+        "id": "GND-01",
+        "name": "Bhairahawa / Sunauli Gateway",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 105,
+        "physiographic_zone": "Terai Lowlands",
+        "what_was": "Historic southern trade terminus connecting Indian plains to the Kali Gandaki salt-grain barter network.",
+        "what_is": "Major cross-border trade gateway & Gautam Buddha International Airport hub.",
+        "what_is_to_be": "Integrated Check Post (ICP), upgraded 6-lane trade artery & East-West Railway junction.",
+        "infra_gaps": "Monsoon floodplain drainage bottlenecks; heavy freight congestion.",
+        "helipad_telecom": "Airport / Full 4G LTE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9856, 28.2096, 822]
+      },
+      "properties": {
+        "id": "GND-02",
+        "name": "Pokhara Hub",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 822,
+        "physiographic_zone": "Mahabharat / Mid-Hills",
+        "what_was": "Mid-hill caravan staging ground for Gurung/Thakali traders moving between Tibet and Terai.",
+        "what_is": "Gandaki Province capital, primary Annapurna & Mustang logistics/rescue base.",
+        "what_is_to_be": "Smart valley urban expansion, Pokhara-Mugling 4-lane expressway completion, regional aviation hub.",
+        "infra_gaps": "Karst sinkhole/subsidence zones around Seti River gorge; peri-urban sprawl.",
+        "helipad_telecom": "International Airport & Rescue Helipads / Full 4G LTE"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.5653, 28.345, 830]
+      },
+      "properties": {
+        "id": "GND-03",
+        "name": "Beni (Myagdi Confluence)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 830,
+        "physiographic_zone": "Mid-Hills Gorge Entry",
+        "what_was": "Traditional toll/barter confluence where Kali Gandaki and Myagdi Khola mule tracks merged.",
+        "what_is": "Gateway to Mustang and Dhaulagiri Circuit; road transition to rugged mountain highway.",
+        "what_is_to_be": "Paved all-weather Beni-Jomsom-Korala North-South Trade Corridor.",
+        "infra_gaps": "Chronic monsoon landslides along Galeshwor-Rupse Chhahara gorge.",
+        "helipad_telecom": "Emergency Helipad / 4G (drops in deep gorge)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.6533, 28.497, 1190]
+      },
+      "properties": {
+        "id": "GND-04",
+        "name": "Tatopani (Myagdi)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 1190,
+        "physiographic_zone": "Deep Kali Gandaki Gorge",
+        "what_was": "Historic hot-spring rest stop for Thakali salt caravans.",
+        "what_is": "Key trekking junction (Annapurna Circuit / Ghorepani) and transit stop.",
+        "what_is_to_be": "Slope-stabilized corridor tunnels/bridges to bypass recurring rockfalls.",
+        "infra_gaps": "Legacy maps still show washed-out old foot-trails overwritten by road widening.",
+        "helipad_telecom": "Limited Landing Zone / Patchy 3G-4G"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.723, 28.7807, 2743]
+      },
+      "properties": {
+        "id": "GND-05",
+        "name": "Jomsom (Mustang HQ)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 2743,
+        "physiographic_zone": "High Mountains / Rain Shadow",
+        "what_was": "Thakali stronghold controlling Kali Gandaki salt-barley exchange.",
+        "what_is": "Mustang District HQ, STOL airport, administrative & mountain rescue hub.",
+        "what_is_to_be": "All-weather highway logistics hub & high-altitude wind/solar microgrid expansion.",
+        "infra_gaps": "Severe afternoon valley winds restrict flights; riverbed flash-flooding.",
+        "helipad_telecom": "STOL Airport & Army Helipad / Reliable 4G"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.7836, 28.8364, 2804]
+      },
+      "properties": {
+        "id": "GND-06",
+        "name": "Kagbeni (Upper Mustang Gate)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 2804,
+        "physiographic_zone": "Trans-Himalaya Entry",
+        "what_was": "Medieval walled fortress town & ancient customs checkpoint into the Kingdom of Lo.",
+        "what_is": "Restricted Area Permit (RAP) checkpoint; pilgrimage site at Kali Gandaki confluence.",
+        "what_is_to_be": "Climate-resilient riverbank embankment following the 2023 Kag Khola debris-flow disaster.",
+        "infra_gaps": "High flash-flood & mudflow vulnerability; outdated hazard zoning on legacy maps.",
+        "helipad_telecom": "Open Riverbed LZ / 4G in village"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9722, 29.0956, 3560]
+      },
+      "properties": {
+        "id": "GND-07",
+        "name": "Charang (Tsarang)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 3560,
+        "physiographic_zone": "Trans-Himalaya",
+        "what_was": "Former seat of the Lo royal family; key monastery & cliff-cave settlement along the salt trail.",
+        "what_is": "Heritage village undergoing rapid transition from foot-trekking to jeep tourism.",
+        "what_is_to_be": "Dedicated separated heritage foot-trail (NATT) vs. motorable trade corridor.",
+        "infra_gaps": "Dust & road-cut erosion encroaching on historic trails; winter water freezing.",
+        "helipad_telecom": "Flat Plateau LZ / Intermittent 3G-4G"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9583, 29.1833, 3840]
+      },
+      "properties": {
+        "id": "GND-08",
+        "name": "Lo Manthang (Walled City)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 3840,
+        "physiographic_zone": "Trans-Himalaya",
+        "what_was": "14th-century walled capital of the Kingdom of Lo; nexus of trans-Himalayan salt & wool trade.",
+        "what_is": "Cultural heritage core of Upper Mustang; restricted-zone trekking terminus.",
+        "what_is_to_be": "Heritage conservation buffer vs. cross-border trade town transformation.",
+        "infra_gaps": "Acute snowmelt decline & groundwater depletion; unmapped medieval sky-cave networks.",
+        "helipad_telecom": "Helipad outside walls / 4G (weather dependent)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [83.9917, 29.3275, 4660]
+      },
+      "properties": {
+        "id": "GND-09",
+        "name": "Korala Border Pass (Nepal-China)",
+        "layer": "L05_L06_Gandaki_Pilot_Corridor",
+        "elevation_m": 4660,
+        "physiographic_zone": "Trans-Himalaya High Pass",
+        "what_was": "Centuries-old seasonal barter pass between Mustang and Tibet.",
+        "what_is": "Newly operationalized high-altitude border crossing (pillar #24).",
+        "what_is_to_be": "Full-scale Korala Integrated Dry Port & Customs Terminal linking China to India via Gandaki.",
+        "infra_gaps": "Extreme altitude hypoxia, winter snowblock, minimal emergency medical facilities.",
+        "helipad_telecom": "High-Altitude LZ / Weak/Cross-border signal"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [83.45, 27.5065, 105],
+          [83.9856, 28.2096, 822],
+          [83.5653, 28.345, 830],
+          [83.6533, 28.497, 1190],
+          [83.723, 28.7807, 2743],
+          [83.7836, 28.8364, 2804],
+          [83.9722, 29.0956, 3560],
+          [83.9583, 29.1833, 3840],
+          [83.9917, 29.3275, 4660]
+        ]
+      },
+      "properties": {
+        "id": "GND-LINE-01",
+        "name": "Gandaki Trans-Himalayan Corridor (Bhairahawa to Korala)",
+        "layer": "L04_L06_Corridor_Alignment",
+        "temporal_scope": "What Was -> What Is -> What Is To Be",
+        "elevation_span_m": "105m to 4660m"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [86.4767, 27.8617, 4580]
+      },
+      "properties": {
+        "id": "GLOF-01",
+        "name": "Tsho Rolpa Glacial Lake (GLOF Risk)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "Hazard / Cryosphere (GLOF)",
+        "elevation_m": 4580,
+        "target_horizon": "Active / 2026-2035 Monitoring",
+        "details": "One of Nepal's largest moraine-dammed glacial lakes in Dolakha (Rolwaling Valley). Downstream threat to Tama Koshi hydropower & settlements."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [86.925, 27.8994, 5010]
+      },
+      "properties": {
+        "id": "GLOF-02",
+        "name": "Imja Tsho Glacial Lake (GLOF Risk)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "Hazard / Cryosphere (GLOF)",
+        "elevation_m": 5010,
+        "target_horizon": "Active / 2026-2035 Monitoring",
+        "details": "Rapidly expanding glacial lake in Khumbu (Solukhumbu). Controlled lowering performed, but ongoing glacial retreat requires continuous remote-sensing tracking."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [84.485, 28.4883, 4044]
+      },
+      "properties": {
+        "id": "GLOF-03",
+        "name": "Thulagi (Dona) Glacial Lake (GLOF Risk)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "Hazard / Cryosphere (GLOF)",
+        "elevation_m": 4044,
+        "target_horizon": "Active / 2026-2035 Monitoring",
+        "details": "High-risk moraine-dammed lake in Manang/Marshyangdi basin threatening downstream hydropower cascade and Dharapani-Besisahar corridor."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [87.095, 27.798, 4550]
+      },
+      "properties": {
+        "id": "GLOF-04",
+        "name": "Lower Barun Glacial Lake (GLOF Risk)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "Hazard / Cryosphere (GLOF)",
+        "elevation_m": 4550,
+        "target_horizon": "Active / 2026-2035 Monitoring",
+        "details": "Fast-growing high-priority GLOF site in Sankhuwasabha threatening the Arun River valley and planned Upper Arun hydropower infrastructure."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [85.1817, 27.1767, 195]
+      },
+      "properties": {
+        "id": "FUT-01",
+        "name": "Kathmandu-Terai Fast Track (Nijgadh Terminus)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "What Is To Be - Transport",
+        "elevation_m": 195,
+        "target_horizon": "2027-2029",
+        "details": "Southern terminus of the 70.97 km expressway slashing Kathmandu-Terai travel to ~1 hour; major urban-growth & logistics catalyst."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [84.782, 27.826, 540]
+      },
+      "properties": {
+        "id": "FUT-02",
+        "name": "Budhi Gandaki Storage Hydropower Footprint",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "What Is To Be - Energy/Reservoir",
+        "elevation_m": 540,
+        "target_horizon": "2030+",
+        "details": "Planned 1,200 MW storage reservoir straddling Dhading & Gorkha; will permanently submerge historical river valleys & require resettlement mapping."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [87.375, 27.675, 1650]
+      },
+      "properties": {
+        "id": "FUT-03",
+        "name": "Upper Arun Hydropower Project (Sankhuwasabha)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "What Is To Be - Energy/Corridor",
+        "elevation_m": 1650,
+        "target_horizon": "2028-2032",
+        "details": "Flagship 1,061 MW peaking run-of-river project driving heavy road & transmission-line buildout along the Koshi North-South corridor."
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [87.416, 27.835, 2250]
+      },
+      "properties": {
+        "id": "FUT-04",
+        "name": "Kimathanka Border Trade Corridor (Koshi North)",
+        "layer": "L07_L10_Future_and_GLOF_Risk",
+        "category": "What Is To Be - Trade Gateway",
+        "elevation_m": 2250,
+        "target_horizon": "2027-2030",
+        "details": "Easternmost strategic North-South link connecting Biratnagar/Jogbani in the Terai to Tibet via the Arun Valley."
+      }
+    }
+  ]
+}

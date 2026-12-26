@@ -1,0 +1,343 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T15:53:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 973483428,
+  "lat": 29.0927173,
+  "lon": 83.9336999,
+  "tags": {
+    "building": "yes",
+    "historic": "castle",
+    "name": "Royal Palace",
+    "ruins": "yes",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 977284017,
+  "lat": 29.0640428,
+  "lon": 83.8729595,
+  "tags": {
+    "building": "yes",
+    "historic": "castle",
+    "name": "Old Royal Palace",
+    "tourism": "attraction"
+  }
+},
+{
+  "type": "node",
+  "id": 1330352604,
+  "lat": 28.0042154,
+  "lon": 84.6290580,
+  "tags": {
+    "historic": "castle",
+    "name": "Dhuni Pati",
+    "name:en": "Dhuni Pati",
+    "tourism": "museum"
+  }
+},
+{
+  "type": "node",
+  "id": 2449068156,
+  "lat": 28.0660032,
+  "lon": 81.6294057,
+  "tags": {
+    "historic": "castle",
+    "junction": "yes",
+    "name": "Setu Bika Chok",
+    "name:en": "Setu BK chok",
+    "name:ne": "सेतु बि.क. चोक",
+    "place": "square"
+  }
+},
+{
+  "type": "node",
+  "id": 3770086516,
+  "lat": 27.8829171,
+  "lon": 83.9312113,
+  "tags": {
+    "historic": "fort",
+    "int_name": "Tintale",
+    "name": "Tintale",
+    "wikidata": "Q20058813",
+    "wikipedia": "en:Tintale"
+  }
+},
+{
+  "type": "node",
+  "id": 4099201703,
+  "lat": 27.7025675,
+  "lon": 85.3076074,
+  "tags": {
+    "addr:city": "Kathmandu",
+    "addr:postcode": "44600",
+    "addr:street": "Falchasa Pode Galli",
+    "amenity": "cafe",
+    "description": "We specialize in custom Birthday Cakes, Chocolate Soufflés, Chocolate Mocha Cakes, Spinach Pies and many more !",
+    "historic": "castle",
+    "name": "हरे राम हरे कृष्ण भवन",
+    "name:en": "Hare Ram Hare Krishna building",
+    "name:ne": "हरे राम हरे कृष्ण भवन",
+    "opening_hours": "Mo-Su 08:00-20:00",
+    "phone": "+977 9818856665 / 9808106455",
+    "smoking": "outside",
+    "website": "https://www.facebook.com/Punte-Bakery-235363433476556/"
+  }
+},
+{
+  "type": "node",
+  "id": 4449435698,
+  "lat": 29.1944601,
+  "lon": 83.9535772,
+  "tags": {
+    "historic": "castle",
+    "name": "Lower Dzong (Queen's)"
+  }
+},
+{
+  "type": "node",
+  "id": 4449435708,
+  "lat": 29.1959977,
+  "lon": 83.9570279,
+  "tags": {
+    "historic": "castle",
+    "name": "Higher Dzon (King's)"
+  }
+},
+{
+  "type": "node",
+  "id": 6784487864,
+  "lat": 28.1418202,
+  "lon": 83.6204898,
+  "tags": {
+    "castle_type": "stately",
+    "historic": "castle",
+    "name": "Regmi House"
+  }
+},
+{
+  "type": "node",
+  "id": 6948468885,
+  "lat": 27.0108342,
+  "lon": 85.4619916,
+  "tags": {
+    "historic": "castle",
+    "name": "Raj kumar singh",
+    "name:en": "Raj kumar singh",
+    "phone": "9849874040"
+  }
+},
+{
+  "type": "node",
+  "id": 6948470888,
+  "lat": 26.9991046,
+  "lon": 85.4829665,
+  "tags": {
+    "historic": "castle",
+    "name": "Ram saran singh",
+    "name:en": "Ram saran singh",
+    "phone": "9817697007"
+  }
+},
+{
+  "type": "node",
+  "id": 6948471685,
+  "lat": 27.0025249,
+  "lon": 85.4669063,
+  "tags": {
+    "historic": "castle",
+    "name": "Dewanand mahato (mehar sir)",
+    "name:en": "Dewanand mahato (mehar sir)",
+    "opening_hours": "Su-Fr 09:00-18:00",
+    "phone": "9854040001"
+  }
+},
+{
+  "type": "node",
+  "id": 7834972622,
+  "lat": 26.7619587,
+  "lon": 82.3909958,
+  "tags": {
+    "access": "yes",
+    "historic": "fort",
+    "name": "Raja Zalim Singh's Mahal - Amorha",
+    "note": "https://en.wikipedia.org/wiki/Amorha"
+  }
+},
+{
+  "type": "node",
+  "id": 8377855617,
+  "lat": 27.1007848,
+  "lon": 87.9375892,
+  "tags": {
+    "addr:street": "Pachathat",
+    "historic": "castle",
+    "name": "napali",
+    "name:en": "Amrita Rai",
+    "opening_hours": "24/7",
+    "phone": "9745148364"
+  }
+},
+{
+  "type": "node",
+  "id": 8930421506,
+  "lat": 28.0578529,
+  "lon": 81.6411789,
+  "tags": {
+    "historic": "fort",
+    "name": "Bichkoti Durbar"
+  }
+},
+{
+  "type": "node",
+  "id": 9807358294,
+  "lat": 27.5024781,
+  "lon": 83.4576312,
+  "tags": {
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Patwa Banquet"
+  }
+},
+{
+  "type": "node",
+  "id": 9969163019,
+  "lat": 27.0052031,
+  "lon": 85.4843296,
+  "tags": {
+    "addr:postcode": "041",
+    "addr:street": "Murtiya",
+    "email": "ak.singh9840091671@gmail.com",
+    "historic": "castle",
+    "name": "Ak singh",
+    "name:en": "Sarlahi",
+    "phone": "9840091671"
+  }
+},
+{
+  "type": "node",
+  "id": 9969163020,
+  "lat": 27.0053145,
+  "lon": 85.4843291,
+  "tags": {
+    "addr:street": "Murtiya",
+    "email": "ak.singh9840091671@gmail.com",
+    "historic": "castle",
+    "name": "Ak singh",
+    "name:en": "Ak singh",
+    "opening_hours": "Sa-Th 09:00-18:00",
+    "phone": "9840091671"
+  }
+},
+{
+  "type": "node",
+  "id": 11669779604,
+  "lat": 29.2020058,
+  "lon": 83.9421148,
+  "tags": {
+    "historic": "castle",
+    "name": "Castle ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 11669779605,
+  "lat": 29.2042164,
+  "lon": 83.9398400,
+  "tags": {
+    "historic": "castle",
+    "name": "Castle ruins"
+  }
+},
+{
+  "type": "node",
+  "id": 11690648235,
+  "lat": 26.4423909,
+  "lon": 80.5458685,
+  "tags": {
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Krishna Marriage Lawn"
+  }
+},
+{
+  "type": "node",
+  "id": 11690671288,
+  "lat": 26.4410620,
+  "lon": 80.5444948,
+  "tags": {
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "Golden Marriage Lawn"
+  }
+},
+{
+  "type": "node",
+  "id": 11690782581,
+  "lat": 26.4348548,
+  "lon": 80.5526805,
+  "tags": {
+    "castle_type": "palace",
+    "historic": "castle",
+    "name": "माँ अन्नपूर्णा गेस्ट हाउस"
+  }
+},
+{
+  "type": "node",
+  "id": 12024619969,
+  "lat": 28.7057368,
+  "lon": 80.3782098,
+  "tags": {
+    "addr:housenumber": "05-0073",
+    "historic": "castle",
+    "name": "Home of Binod Karkee Sir"
+  }
+},
+{
+  "type": "node",
+  "id": 14013870701,
+  "lat": 28.1449025,
+  "lon": 83.6219807,
+  "tags": {
+    "addr:postcode": "33314",
+    "addr:street": "Jaimini municipality 06 Arjewa Baglung",
+    "email": "sendmeyou666@gmail.com",
+    "historic": "castle",
+    "name": "Thapa Residence",
+    "opening_hours": "Sa 00:00-24:00"
+  }
+},
+{
+  "type": "node",
+  "id": 14104806308,
+  "lat": 26.3536498,
+  "lon": 85.0981177,
+  "tags": {
+    "building": "yes",
+    "historic": "castle",
+    "landuse": "government",
+    "name": "Mehsi Mahal"
+  }
+},
+{
+  "type": "node",
+  "id": 14182345770,
+  "lat": 26.6561567,
+  "lon": 86.7028562,
+  "tags": {
+    "access": "permit",
+    "historic": "fort",
+    "name": "Kancha Khoriya Gadhi"
+  }
+}
+
+  ]
+}

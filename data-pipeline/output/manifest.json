@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Nepal Tip-to-Toe Offline GIS Pack Manifest",
+  "generated_utc": "2026-12-25T15:58:17Z",
+  "crs": "EPSG:4326",
+  "tile_projection": "EPSG:3857",
+  "nepal_bbox_wgs84": [
+    80.058,
+    26.347,
+    88.201,
+    30.447
+  ],
+  "hash_algorithm": "SHA-256",
+  "pack_count": 19,
+  "packs": [
+    {
+      "pack_id": "core_master_db",
+      "title": "Nepal Master Spatial Database (FTS5 + R-Tree)",
+      "kind": "CORE_DB",
+      "file": "nepal_master.db",
+      "size_bytes": 1990656,
+      "sha256": "26645f59ac50aad008bef2bd891ec39c9be3a4e0ee00be433c643180067ad987",
+      "bbox": [
+        80.058,
+        26.347,
+        88.201,
+        30.447
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "core_master_geojson",
+      "title": "Nepal 10-Layer Master GeoJSON",
+      "kind": "CORE_GEOJSON",
+      "file": "nepal_master_layers.geojson",
+      "size_bytes": 2138222,
+      "sha256": "6aee7b4847627c4ecd42edcec841522569344643fc218fd60df5e83b8381477f",
+      "bbox": [
+        80.058,
+        26.347,
+        88.201,
+        30.447
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "core_admin_boundaries",
+      "title": "Nepal Official Admin Boundaries (7 Provinces / 77 Districts)",
+      "kind": "CORE_ADMIN",
+      "file": "nepal_admin_overlay.geojson",
+      "size_bytes": 32975,
+      "sha256": "215cb3b1654197699e4a27f7426e4f018bd8994a6fa507170f6bf07281882ab6",
+      "bbox": [
+        80.058,
+        26.347,
+        88.201,
+        30.447
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "core_egm96_geoid",
+      "title": "Official NGA EGM96 15' Nepal Geoid Grid",
+      "kind": "CORE_GEOID",
+      "file": "egm96_nepal_15m.bin",
+      "size_bytes": 4836,
+      "sha256": "8c0226f82d91d89808a2fb740929f2c38853e9445dadf6033a170b5f6bbc2af9",
+      "bbox": [
+        80.058,
+        26.347,
+        88.201,
+        30.447
+      ],
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_koshi",
+      "title": "Koshi Province (Province 1)",
+      "title_ne": "कोशी प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_koshi.geojson",
+      "size_bytes": 322119,
+      "sha256": "95da90d222474d19deaee37de3d792755de5c68c0802e0cda3f060341ad20fdf",
+      "bbox": [
+        86.1,
+        26.347,
+        88.201,
+        28.15
+      ],
+      "feature_count": 322,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_madhesh",
+      "title": "Madhesh Province",
+      "title_ne": "मधेश प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_madhesh.geojson",
+      "size_bytes": 204816,
+      "sha256": "38465fbb04f7ff2784066e735a73260525716f25539626047cb6ac98263b7f24",
+      "bbox": [
+        84.4,
+        26.4,
+        87.05,
+        27.35
+      ],
+      "feature_count": 198,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_bagmati",
+      "title": "Bagmati Province",
+      "title_ne": "बागमती प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_bagmati.geojson",
+      "size_bytes": 412917,
+      "sha256": "73f04f6e2b88ac51e72e4536c322bf115465b462c4c2b6788ee7f930edfc60fa",
+      "bbox": [
+        83.9,
+        26.9,
+        86.65,
+        28.45
+      ],
+      "feature_count": 421,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_gandaki",
+      "title": "Gandaki Province",
+      "title_ne": "गण्डकी प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_gandaki.geojson",
+      "size_bytes": 535066,
+      "sha256": "8c0141eac3f81c2cb0c1b4c293910f571af03cf979e5e748ca7c302d2b84d51c",
+      "bbox": [
+        82.85,
+        27.42,
+        85.2,
+        29.36
+      ],
+      "feature_count": 573,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_lumbini",
+      "title": "Lumbini Province",
+      "title_ne": "लुम्बिनी प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_lumbini.geojson",
+      "size_bytes": 622607,
+      "sha256": "e8052cec9d0a5efa9acae1b0658a9c9fe46e6538621d5c2cf382046bcc74ecfd",
+      "bbox": [
+        81.0,
+        27.3,
+        84.1,
+        28.9
+      ],
+      "feature_count": 682,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_karnali",
+      "title": "Karnali Province",
+      "title_ne": "कर्णाली प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_karnali.geojson",
+      "size_bytes": 917368,
+      "sha256": "318316d098eb6d1f522ef810616bcb7151329ec0bd0e48293f7cba351f842954",
+      "bbox": [
+        81.2,
+        28.1,
+        83.7,
+        30.447
+      ],
+      "feature_count": 1034,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "prov_sudurpashchim",
+      "title": "Sudurpashchim Province",
+      "title_ne": "सुदूरपश्चिम प्रदेश",
+      "kind": "PROVINCE",
+      "file": "packs/prov_sudurpashchim.geojson",
+      "size_bytes": 465853,
+      "sha256": "eac4f588b3ec7b9e61ea3ebb9878be432d6441b775f3f951aafed563cd283173",
+      "bbox": [
+        80.058,
+        28.35,
+        81.9,
+        30.3
+      ],
+      "feature_count": 503,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_gandaki",
+      "title": "Gandaki Trans-Himalayan Corridor (Bhairahawa - Pokhara - Mustang - Korala)",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_gandaki.geojson",
+      "size_bytes": 290154,
+      "sha256": "ececf1f95fd4c9c1fdfb90b6ab24e443dedd5bf5b104198f37e0199ad629c38e",
+      "bbox": [
+        83.3,
+        27.45,
+        84.3,
+        29.4
+      ],
+      "feature_count": 297,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_koshi",
+      "title": "Koshi - Arun - Kimathanka North-South Corridor",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_koshi.geojson",
+      "size_bytes": 200432,
+      "sha256": "67e812734b6b756fded0ca16087c80b41a9cc71e7c4397531a228f3cc8d8f77d",
+      "bbox": [
+        86.8,
+        26.35,
+        88.201,
+        28.05
+      ],
+      "feature_count": 196,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_karnali",
+      "title": "Karnali - Humla - Hilsa Basin Corridor",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_karnali.geojson",
+      "size_bytes": 586498,
+      "sha256": "c180f020a303110768d2603653b751e082e5675a2bdd34c7c6218993c64f8ef8",
+      "bbox": [
+        81.2,
+        28.3,
+        82.6,
+        30.447
+      ],
+      "feature_count": 652,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_khumbu",
+      "title": "Khumbu / Sagarmatha / Rolwaling High Himalaya",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_khumbu.geojson",
+      "size_bytes": 80533,
+      "sha256": "12876131513fe6835fe2b323957308a012d301c93bd43b3cd7e88eda6727d9e4",
+      "bbox": [
+        86.25,
+        27.55,
+        87.25,
+        28.12
+      ],
+      "feature_count": 79,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_annapurna",
+      "title": "Annapurna - Manang - Marshyangdi Circuit",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_annapurna.geojson",
+      "size_bytes": 192677,
+      "sha256": "2c996fd99baee95327ab08724286365bcdc507ea6e782fac22d5b32647a2044c",
+      "bbox": [
+        83.55,
+        28.15,
+        84.7,
+        28.95
+      ],
+      "feature_count": 199,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_langtang",
+      "title": "Langtang - Rasuwagadhi - Helambu Corridor",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_langtang.geojson",
+      "size_bytes": 51393,
+      "sha256": "bdf2be07bef290f5c1b4fd1b8cf8292e45acdea27e3fdf2a0bd2442a3c33d0e1",
+      "bbox": [
+        85.05,
+        27.8,
+        85.95,
+        28.45
+      ],
+      "feature_count": 46,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_dolpo",
+      "title": "Upper & Lower Dolpo Trans-Himalaya",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_dolpo.geojson",
+      "size_bytes": 116524,
+      "sha256": "fc078237b5c1f4fb8b38b13e27f7e262c2a6644d727a951a6da3330475936cf5",
+      "bbox": [
+        82.55,
+        28.65,
+        83.65,
+        29.65
+      ],
+      "feature_count": 118,
+      "status": "AVAILABLE"
+    },
+    {
+      "pack_id": "corr_farwest",
+      "title": "Far-West / Api-Saipal / Dodhara Chandani Corridor",
+      "title_ne": "UNKNOWN",
+      "kind": "CORRIDOR",
+      "file": "packs/corr_farwest.geojson",
+      "size_bytes": 318276,
+      "sha256": "f51f77fa40a9bb3398ae8a5bb93b182976aa8f6edb025675bbc0029b668c4873",
+      "bbox": [
+        80.058,
+        28.7,
+        81.5,
+        30.3
+      ],
+      "feature_count": 332,
+      "status": "AVAILABLE"
+    }
+  ]
+}

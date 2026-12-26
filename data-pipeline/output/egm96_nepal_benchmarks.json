@@ -1,0 +1,57 @@
+{
+  "source_file": "/data/user/0/com.vscodroid/files/projects/nepal-tip-to-toe/data-pipeline/inputs/geoid/egm96_15.gtx",
+  "source_sha256": "c02a6eb70a7a78efebe5adf3ade626eb75390e170bb8b3f36136a2c28f5326a0",
+  "subset_bounds": {
+    "lat_min": 25.0,
+    "lat_max": 32.0,
+    "lon_min": 79.0,
+    "lon_max": 89.0,
+    "delta_deg": 0.25,
+    "rows": 29,
+    "cols": 41
+  },
+  "output_bytes": 4836,
+  "payload_sha256": "d7fd1f54e1911ecadf6e6a7d1a9851a04080d4c0ba554e1decd24bad5d534fc0",
+  "benchmarks": {
+    "Bhairahawa_Sunauli_GND01": {
+      "lat": 27.5065,
+      "lon": 83.45,
+      "egm96_undulation_m": -63.3265
+    },
+    "Pokhara_Hub_GND02": {
+      "lat": 28.2096,
+      "lon": 83.9856,
+      "egm96_undulation_m": -46.8333
+    },
+    "Jomsom_Mustang_GND05": {
+      "lat": 28.7807,
+      "lon": 83.723,
+      "egm96_undulation_m": -36.2913
+    },
+    "Lo_Manthang_GND08": {
+      "lat": 29.1833,
+      "lon": 83.9583,
+      "egm96_undulation_m": -29.2157
+    },
+    "Korala_Pass_GND09": {
+      "lat": 29.3275,
+      "lon": 83.9917,
+      "egm96_undulation_m": -28.2195
+    },
+    "Imja_Tsho_GLOF02": {
+      "lat": 27.8994,
+      "lon": 86.925,
+      "egm96_undulation_m": -29.9647
+    },
+    "Sagarmatha_Everest_Summit": {
+      "lat": 27.9881,
+      "lon": 86.925,
+      "egm96_undulation_m": -28.8664
+    },
+    "Kechana_Lowland_Koshi": {
+      "lat": 26.4017,
+      "lon": 87.9775,
+      "egm96_undulation_m": -56.8347
+    }
+  }
+}

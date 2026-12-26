@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nepaltiptotoe.org/schemas/nepal-feature-v1.schema.json",
+  "title": "Nepal Tip-to-Toe Grounded 4D Geospatial Feature",
+  "description": "Strict WGS84 (EPSG:4326) GeoJSON Feature schema enforcing provenance, verification status, Nepal bounding-box integrity, and 4D temporal attributes (WHAT_WAS, WHAT_IS, WHAT_IS_TO_BE).",
+  "type": "object",
+  "required": ["type", "geometry", "properties"],
+  "properties": {
+    "type": { "const": "Feature" },
+    "geometry": {
+      "type": "object",
+      "required": ["type", "coordinates"],
+      "properties": {
+        "type": {
+          "enum": ["Point", "LineString", "Polygon", "MultiPoint", "MultiLineString", "MultiPolygon"]
+        },
+        "coordinates": { "type": "array" }
+      }
+    },
+    "properties": {
+      "type": "object",
+      "required": [
+        "feature_id",
+        "name",
+        "name_ne",
+        "layer_code",
+        "category",
+        "temporal_epoch",
+        "what_was",
+        "what_is",
+        "what_is_to_be",
+        "physiographic_zone",
+        "province",
+        "district",
+        "palika",
+        "source",
+        "verification_status",
+        "last_verified_utc",
+        "confidence_score"
+      ],
+      "properties": {
+        "feature_id": { "type": "string", "minLength": 2, "maxLength": 128 },
+        "name": { "type": "string", "minLength": 1 },
+        "name_ne": { "type": "string", "minLength": 1 },
+        "aliases": { "type": "string" },
+        "layer_code": {
+          "enum": ["L01", "L02", "L03", "L04", "L05", "L06", "L07", "L08", "L09", "L10"]
+        },
+        "category": { "type": "string", "minLength": 1 },
+        "temporal_epoch": {
+          "enum": ["WHAT_WAS", "WHAT_IS", "WHAT_IS_TO_BE", "MULTI_EPOCH"]
+        },
+        "what_was": { "type": "string" },
+        "what_is": { "type": "string" },
+        "what_is_to_be": { "type": "string" },
+        "elevation_m": { "type": ["number", "null"], "minimum": 50.0, "maximum": 8855.0 },
+        "physiographic_zone": {
+          "enum": ["TERAI", "SIWALIK", "MID_HILLS", "HIGH_MOUNTAINS", "TRANS_HIMALAYA", "UNKNOWN"]
+        },
+        "province": { "type": "string" },
+        "district": { "type": "string" },
+        "palika": { "type": "string" },
+        "helipad_telecom": { "type": "string" },
+        "infra_gaps": { "type": "string" },
+        "target_horizon": { "type": "string" },
+        "details": { "type": "string" },
+        "source": { "type": "string", "minLength": 2 },
+        "verification_status": {
+          "enum": [
+            "FIELD_VERIFIED",
+            "OFFICIAL_SURVEY",
+            "OSM_COMMUNITY",
+            "PROJECTED_FUTURE",
+            "UNVERIFIED_ORAL_HISTORY"
+          ]
+        },
+        "last_verified_utc": { "type": "string", "minLength": 7 },
+        "confidence_score": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    }
+  }
+}

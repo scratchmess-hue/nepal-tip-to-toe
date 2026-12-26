@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Nepal Tip-to-Toe</string>
+    <string name="tracking_channel_name">Mountain GNSS Track Recorder</string>
+    <string name="tracking_channel_desc">Battery-optimized offline GPX/GeoJSON track recording for high-altitude terrain.</string>
+</resources>

@@ -1,0 +1,1481 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API via overpass-rust v.0.3.6",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-25T15:55:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1042092334,
+  "lat": 28.4929314,
+  "lon": 83.0503961,
+  "tags": {
+    "aeroway": "aerodrome",
+    "ele": "2728",
+    "icao": "VNDR",
+    "name": "Dhorpatan Airport",
+    "source": "ourairports.com"
+  }
+},
+{
+  "type": "node",
+  "id": 1042092383,
+  "lat": 28.2670109,
+  "lon": 82.7562651,
+  "tags": {
+    "aeroway": "aerodrome",
+    "ele": "1250",
+    "iata": "RPA",
+    "icao": "VNRP",
+    "name": "Rolpa Airport",
+    "source": "ourairports.com",
+    "wikidata": "Q108760076"
+  }
+},
+{
+  "type": "node",
+  "id": 1130842810,
+  "lat": 29.5921124,
+  "lon": 80.2393084,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 1437729450,
+  "lat": 26.5089626,
+  "lon": 87.0181843,
+  "tags": {
+    "aeroway": "aerodrome",
+    "disused": "yes",
+    "name": "Birpur Abandoned Airstrip"
+  }
+},
+{
+  "type": "node",
+  "id": 2263128846,
+  "lat": 28.0125371,
+  "lon": 83.9638391,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 2319501384,
+  "lat": 27.6258495,
+  "lon": 86.2306576,
+  "tags": {
+    "aeroway": "aerodrome",
+    "disused": "yes",
+    "ele": "1848",
+    "iata": "JIR",
+    "icao": "VNJI",
+    "name": "जिरी विमानस्थल",
+    "name:en": "Jiri Airport",
+    "name:fa": "فرودگاه جیری",
+    "name:ne": "जिरी विमानस्थल",
+    "name:ur": "جیری ہوائی اڈہ",
+    "note": "currently inoperative",
+    "wikidata": "Q35268777"
+  }
+},
+{
+  "type": "node",
+  "id": 2413200236,
+  "lat": 30.4338533,
+  "lon": 80.4732285,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 2449130803,
+  "lat": 27.5045704,
+  "lon": 83.4517149,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 2630869384,
+  "lat": 28.9626412,
+  "lon": 80.1885853,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 2740071057,
+  "lat": 28.6077964,
+  "lon": 81.6386317,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3061250262,
+  "lat": 28.6303688,
+  "lon": 82.1924267,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3066837840,
+  "lat": 28.8735683,
+  "lon": 82.4816687,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3188798590,
+  "lat": 27.5171510,
+  "lon": 86.5842756,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3463951916,
+  "lat": 29.2743478,
+  "lon": 80.6208133,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3476861529,
+  "lat": 27.7131008,
+  "lon": 85.5224736,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3476861530,
+  "lat": 27.7112228,
+  "lon": 85.5210040,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3477288101,
+  "lat": 27.9025002,
+  "lon": 85.1506436,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3477288144,
+  "lat": 27.9672155,
+  "lon": 85.3686602,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3479847896,
+  "lat": 28.5868476,
+  "lon": 85.1102367,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3479892903,
+  "lat": 27.5491933,
+  "lon": 84.3308212,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3481758641,
+  "lat": 28.2921006,
+  "lon": 84.3758457,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3485179840,
+  "lat": 27.4504901,
+  "lon": 84.9804459,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3485526111,
+  "lat": 28.2079175,
+  "lon": 83.6741097,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3486389727,
+  "lat": 27.9493835,
+  "lon": 85.0473257,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Helipad in Samari"
+  }
+},
+{
+  "type": "node",
+  "id": 3487183797,
+  "lat": 27.8785206,
+  "lon": 84.5897437,
+  "tags": {
+    "addr:city": "Darechok",
+    "addr:postcode": "44206",
+    "addr:street": "Cable Car Station",
+    "aeroway": "helipad",
+    "name": "Kurintar Heliport"
+  }
+},
+{
+  "type": "node",
+  "id": 3488116321,
+  "lat": 27.3568208,
+  "lon": 86.7480294,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3493845039,
+  "lat": 28.3753830,
+  "lon": 83.8108936,
+  "tags": {
+    "aeroway": "helipad",
+    "note": "Ghandruk at National Trust for Nature Conversation - seen onsite 2015-Feb"
+  }
+},
+{
+  "type": "node",
+  "id": 3500088465,
+  "lat": 28.1588602,
+  "lon": 85.4216838,
+  "tags": {
+    "aeroway": "helipad",
+    "check_date": "07-NOV-12 05:19",
+    "ele": "2563",
+    "name": "Rimche",
+    "note": "check location",
+    "source": "helicopter pilot gpx"
+  }
+},
+{
+  "type": "node",
+  "id": 3504624850,
+  "lat": 27.6038700,
+  "lon": 85.8687100,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Gaswara",
+    "note": "landing zone used by V22 Osprey on 2015-05-07",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145452.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 3504753344,
+  "lat": 27.4198200,
+  "lon": 85.8684700,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Rakathum",
+    "note": "landing zone used by V22 Osprey on 2015-05-07",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145452.aspx",
+    "surface": "sand"
+  }
+},
+{
+  "type": "node",
+  "id": 3506746339,
+  "lat": 26.8581792,
+  "lon": 85.9627149,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3511449990,
+  "lat": 27.3145269,
+  "lon": 86.5028601,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3512058586,
+  "lat": 27.7712274,
+  "lon": 85.7276424,
+  "tags": {
+    "aeroway": "helipad",
+    "fixme": "moved north east?"
+  }
+},
+{
+  "type": "node",
+  "id": 3512927708,
+  "lat": 27.2077900,
+  "lon": 85.9177000,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Sindhuli",
+    "note": "Report contains photo with legend: \"Image to show that a section of UH-1Y and 1 MV-22 can all land in Sindhuli\"",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145585.aspx ; Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3513156727,
+  "lat": 27.8446300,
+  "lon": 86.0711600,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Bigu",
+    "note": "\"suitable for UH 1 and MV 22\"",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145481.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 3513173863,
+  "lat": 27.8061600,
+  "lon": 86.1966900,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Orang",
+    "note": "\"suitable for UH 1\"",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145481.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 3513225437,
+  "lat": 27.7500100,
+  "lon": 86.0833400,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Kopachagu",
+    "note": "\"BOTH KHOPACHAGU AND SHYAMA ARE SUITABLE, HOWEVER MORE COORDINATION NEEDS TO BE DONE WITH THE NEPALESE ARMY BEFORE LANDING CAN OCCUR\"",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145481.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 3515016764,
+  "lat": 29.2423341,
+  "lon": 80.9332438,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3518126435,
+  "lat": 27.8250606,
+  "lon": 86.6611753,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3522208326,
+  "lat": 29.5449742,
+  "lon": 81.1999558,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3524370768,
+  "lat": 28.0475533,
+  "lon": 86.1696712,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3529224054,
+  "lat": 28.3201854,
+  "lon": 83.7885084,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "Bing"
+  }
+},
+{
+  "type": "node",
+  "id": 3538232385,
+  "lat": 26.9922687,
+  "lon": 86.2517651,
+  "tags": {
+    "aeroway": "helipad",
+    "source:position": "Bing 2013"
+  }
+},
+{
+  "type": "node",
+  "id": 3551732481,
+  "lat": 27.6548300,
+  "lon": 85.6250000,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Panchkal",
+    "note": "used by MV-22B Osprey to load food, twice on 2015-05-08",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145482.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 3552122986,
+  "lat": 27.0214654,
+  "lon": 86.6144022,
+  "tags": {
+    "aeroway": "helipad",
+    "source:position": "Bing 2013"
+  }
+},
+{
+  "type": "node",
+  "id": 3552424083,
+  "lat": 27.4452311,
+  "lon": 86.2970038,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Polthali HLZ",
+    "note": "coordinates in report photo are off, but buildings are characteristically recognizable",
+    "source": "https://community.apan.org/pacom-hadr/nepal_hadr/m/documents/145699.aspx"
+  }
+},
+{
+  "type": "node",
+  "id": 3723889671,
+  "lat": 28.4175222,
+  "lon": 83.0848520,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 3730684254,
+  "lat": 28.2463281,
+  "lon": 82.8581512,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 4067937269,
+  "lat": 28.9552045,
+  "lon": 82.8912799,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Army helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 4225775729,
+  "lat": 29.1315026,
+  "lon": 80.3562061,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 4387078877,
+  "lat": 28.8162311,
+  "lon": 83.8693886,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 4963731982,
+  "lat": 26.4289223,
+  "lon": 80.3292417,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5004593165,
+  "lat": 26.6509467,
+  "lon": 88.0506054,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5048352136,
+  "lat": 26.6185847,
+  "lon": 87.0301218,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5048588603,
+  "lat": 26.6183490,
+  "lon": 87.0298610,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5063895595,
+  "lat": 27.6688842,
+  "lon": 84.5992166,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5153343890,
+  "lat": 27.8963489,
+  "lon": 84.7134384,
+  "tags": {
+    "aeroway": "helipad",
+    "emergency": "landing_site",
+    "name": "Helicopter Landing Site"
+  }
+},
+{
+  "type": "node",
+  "id": 5153344148,
+  "lat": 27.8953414,
+  "lon": 84.7159141,
+  "tags": {
+    "aeroway": "helipad",
+    "emergency": "landing_site",
+    "name": "Helicopter Landing Site"
+  }
+},
+{
+  "type": "node",
+  "id": 5153344149,
+  "lat": 27.8971679,
+  "lon": 84.7162132,
+  "tags": {
+    "aeroway": "helipad",
+    "emergency": "landing_site",
+    "name": "Helicopter Landing Site"
+  }
+},
+{
+  "type": "node",
+  "id": 5277744308,
+  "lat": 27.2191859,
+  "lon": 87.6532897,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5392509040,
+  "lat": 28.0654333,
+  "lon": 81.6249586,
+  "tags": {
+    "aeroway": "aerodrome",
+    "contact:phone": "08147825",
+    "name": "Nepalgunj Travels Pvt.Ltd.",
+    "opening_hours": "10:00-16:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5471194688,
+  "lat": 29.5521729,
+  "lon": 81.8041268,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5746166141,
+  "lat": 28.1139193,
+  "lon": 82.2927114,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 5778977461,
+  "lat": 26.8772916,
+  "lon": 87.9054648,
+  "tags": {
+    "aeroway": "aerodrome",
+    "name": "Phalgunanda Sukilumba Airport",
+    "start_date": "2018-06"
+  }
+},
+{
+  "type": "node",
+  "id": 5985065732,
+  "lat": 29.6594205,
+  "lon": 81.8628568,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "35",
+    "name": "Shreenagar Helipad",
+    "name:en": "Shreenagar Helipad",
+    "width": "25"
+  }
+},
+{
+  "type": "node",
+  "id": 5985065733,
+  "lat": 29.6524500,
+  "lon": 81.8682893,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "26",
+    "name": "Puchum Danda Helipad",
+    "name:en": "Puchum Danda Helipad",
+    "width": "25"
+  }
+},
+{
+  "type": "node",
+  "id": 6132006198,
+  "lat": 27.6627386,
+  "lon": 85.3030705,
+  "tags": {
+    "access": "emergency",
+    "aeroway": "helipad",
+    "operator": "Nepal Mediciti Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 6573786219,
+  "lat": 28.5244319,
+  "lon": 84.8313121,
+  "tags": {
+    "aeroway": "helipad",
+    "ele": "6864"
+  }
+},
+{
+  "type": "node",
+  "id": 6645841861,
+  "lat": 30.2222653,
+  "lon": 80.9102216,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 6901751435,
+  "lat": 30.0598434,
+  "lon": 81.6162407,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "40",
+    "source": "naxa",
+    "width": "20"
+  }
+},
+{
+  "type": "node",
+  "id": 6902128394,
+  "lat": 30.0790841,
+  "lon": 81.5235972,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "naxa"
+  }
+},
+{
+  "type": "node",
+  "id": 6904529643,
+  "lat": 30.1521377,
+  "lon": 81.3303429,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "20",
+    "source": "naxa",
+    "width": "20"
+  }
+},
+{
+  "type": "node",
+  "id": 6904862160,
+  "lat": 30.2060764,
+  "lon": 81.4588413,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "300",
+    "source": "naxa",
+    "width": "200"
+  }
+},
+{
+  "type": "node",
+  "id": 6908360020,
+  "lat": 29.9674574,
+  "lon": 81.8203702,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "15",
+    "source": "Naxa",
+    "width": "15"
+  }
+},
+{
+  "type": "node",
+  "id": 6915305993,
+  "lat": 29.8219178,
+  "lon": 81.9585496,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "53",
+    "source": "naxa",
+    "width": "34"
+  }
+},
+{
+  "type": "node",
+  "id": 6915305997,
+  "lat": 29.8114969,
+  "lon": 81.9617354,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "56",
+    "source": "naxa",
+    "width": "31"
+  }
+},
+{
+  "type": "node",
+  "id": 6923832873,
+  "lat": 29.7892918,
+  "lon": 81.9969475,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "26",
+    "source": "naxa",
+    "width": "25"
+  }
+},
+{
+  "type": "node",
+  "id": 6927196993,
+  "lat": 29.7488753,
+  "lon": 82.0602764,
+  "tags": {
+    "aeroway": "helipad",
+    "length": "33",
+    "source": "naxa",
+    "width": "27"
+  }
+},
+{
+  "type": "node",
+  "id": 6947854594,
+  "lat": 27.8547242,
+  "lon": 86.8252308,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 6959334618,
+  "lat": 30.2387841,
+  "lon": 80.9758902,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 6966299855,
+  "lat": 28.4852246,
+  "lon": 83.8887980,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 6966300340,
+  "lat": 28.4576099,
+  "lon": 83.8569514,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 6968249319,
+  "lat": 28.4186124,
+  "lon": 83.8188151,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 6976398444,
+  "lat": 28.2964582,
+  "lon": 83.8178085,
+  "tags": {
+    "aeroway": "helipad",
+    "ref": "Helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 7036827775,
+  "lat": 27.9547193,
+  "lon": 86.6930813,
+  "tags": {
+    "aeroway": "helipad",
+    "lit": "no",
+    "surface": "grass"
+  }
+},
+{
+  "type": "node",
+  "id": 7054108210,
+  "lat": 29.7812379,
+  "lon": 81.9453853,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "naxa"
+  }
+},
+{
+  "type": "node",
+  "id": 7315542714,
+  "lat": 28.4779550,
+  "lon": 81.7846204,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8280892290,
+  "lat": 28.8306472,
+  "lon": 83.3928837,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Helipad",
+    "source": "yil2020"
+  }
+},
+{
+  "type": "node",
+  "id": 8292586959,
+  "lat": 29.0001587,
+  "lon": 82.6532873,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Daira Helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8306207199,
+  "lat": 29.1271127,
+  "lon": 82.5632147,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "yil2020"
+  }
+},
+{
+  "type": "node",
+  "id": 8317646345,
+  "lat": 29.1718454,
+  "lon": 81.5758467,
+  "tags": {
+    "aeroway": "aerodrome",
+    "description": "Underconstruction",
+    "name": "Suntharali Airport-Kotbada",
+    "source": "yil2020"
+  }
+},
+{
+  "type": "node",
+  "id": 8317671778,
+  "lat": 29.1921175,
+  "lon": 81.5556691,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Helipad",
+    "source": "yil2020"
+  }
+},
+{
+  "type": "node",
+  "id": 8389358167,
+  "lat": 29.6129369,
+  "lon": 80.8595198,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389358168,
+  "lat": 29.6267808,
+  "lon": 80.8148289,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387184,
+  "lat": 29.5889199,
+  "lon": 81.2292087,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387185,
+  "lat": 29.6472218,
+  "lon": 81.1971804,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387186,
+  "lat": 29.6969896,
+  "lon": 81.3679406,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387187,
+  "lat": 29.7257780,
+  "lon": 81.3317757,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387188,
+  "lat": 29.7739575,
+  "lon": 81.2799742,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387189,
+  "lat": 29.7701061,
+  "lon": 81.2753186,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8389387190,
+  "lat": 29.7781289,
+  "lon": 81.2748887,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8789073012,
+  "lat": 26.9018412,
+  "lon": 86.0471313,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 8859265717,
+  "lat": 27.8436440,
+  "lon": 83.5443212,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Lumbini Medical College"
+  }
+},
+{
+  "type": "node",
+  "id": 8874400258,
+  "lat": 26.5038199,
+  "lon": 86.7453325,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 9190143241,
+  "lat": 27.3830076,
+  "lon": 87.2057739,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 9554136046,
+  "lat": 27.5702950,
+  "lon": 85.4009704,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 9602664248,
+  "lat": 28.4401761,
+  "lon": 81.8518943,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Gurbhakot Municipality Helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 9754062336,
+  "lat": 28.5396370,
+  "lon": 81.1171943,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Tikapur Army Barrack"
+  }
+},
+{
+  "type": "node",
+  "id": 9897887598,
+  "lat": 26.9966415,
+  "lon": 84.8200845,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 10121417304,
+  "lat": 27.6840823,
+  "lon": 85.3459460,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Fish Tail Air Helicopter Charter and Rescue Services"
+  }
+},
+{
+  "type": "node",
+  "id": 10166919324,
+  "lat": 27.8157727,
+  "lon": 86.7232486,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 10569399790,
+  "lat": 27.0261106,
+  "lon": 87.3110974,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "Hile Helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 10898809232,
+  "lat": 27.5923436,
+  "lon": 86.6245822,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 11121567194,
+  "lat": 28.9865621,
+  "lon": 82.8181440,
+  "tags": {
+    "aeroway": "aerodrome",
+    "alt_name": "Jhuphal Airport",
+    "name": "Dolpa Airport"
+  }
+},
+{
+  "type": "node",
+  "id": 11124192149,
+  "lat": 29.6677227,
+  "lon": 80.5457604,
+  "tags": {
+    "aeroway": "aerodrome",
+    "code": "DAP",
+    "name": "Darchula Airport (IATA)"
+  }
+},
+{
+  "type": "node",
+  "id": 11506198718,
+  "lat": 27.6853229,
+  "lon": 86.7257282,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 11618834425,
+  "lat": 27.9851433,
+  "lon": 82.1811372,
+  "tags": {
+    "aeroway": "helipad",
+    "military_service": "army"
+  }
+},
+{
+  "type": "node",
+  "id": 11688144061,
+  "lat": 27.5712057,
+  "lon": 80.6696254,
+  "tags": {
+    "aeroway": "helipad",
+    "name": "gic helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 11708154968,
+  "lat": 27.8561357,
+  "lon": 86.7939988,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 11833249515,
+  "lat": 28.4206388,
+  "lon": 83.7329259,
+  "tags": {
+    "aeroway": "helipad",
+    "lit": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11868558017,
+  "lat": 28.5421999,
+  "lon": 84.7700226,
+  "tags": {
+    "aeroway": "helipad",
+    "lit": "no",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "node",
+  "id": 11939372160,
+  "lat": 28.6452154,
+  "lon": 84.0741587,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 11939590341,
+  "lat": 28.7784812,
+  "lon": 83.9718966,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12014575723,
+  "lat": 27.9454206,
+  "lon": 80.7896161,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12116718688,
+  "lat": 27.8303784,
+  "lon": 86.6523483,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12118789007,
+  "lat": 29.1322602,
+  "lon": 80.3561510,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12123485283,
+  "lat": 28.9517307,
+  "lon": 80.1487187,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12131198983,
+  "lat": 28.9594680,
+  "lon": 80.1903281,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12325526119,
+  "lat": 26.7462540,
+  "lon": 83.4242030,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12365346780,
+  "lat": 28.6980291,
+  "lon": 84.2550324,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12778061996,
+  "lat": 27.8364525,
+  "lon": 86.7612179,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12778107163,
+  "lat": 27.8115447,
+  "lon": 86.7172563,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12785701889,
+  "lat": 27.9485486,
+  "lon": 86.8112850,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12785720647,
+  "lat": 27.9477035,
+  "lon": 86.8110437,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12797638101,
+  "lat": 27.8365388,
+  "lon": 86.7610025,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12859980797,
+  "lat": 28.4977019,
+  "lon": 83.6545640,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12871033616,
+  "lat": 28.5309229,
+  "lon": 83.8790735,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12901373024,
+  "lat": 29.5208273,
+  "lon": 80.9641872,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 12901838978,
+  "lat": 29.4792989,
+  "lon": 80.9280206,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 13348971015,
+  "lat": 27.3539634,
+  "lon": 87.1413016,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 14251957491,
+  "lat": 27.3999632,
+  "lon": 80.1372385,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 14251957492,
+  "lat": 27.3995869,
+  "lon": 80.1375818,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 14251957493,
+  "lat": 27.3996846,
+  "lon": 80.1369542,
+  "tags": {
+    "aeroway": "helipad"
+  }
+},
+{
+  "type": "node",
+  "id": 14303557882,
+  "lat": 29.3766599,
+  "lon": 81.1373806,
+  "tags": {
+    "access": "private",
+    "aeroway": "helipad",
+    "lit": "no",
+    "surface": "ground"
+  }
+},
+{
+  "type": "node",
+  "id": 14344895877,
+  "lat": 27.8931985,
+  "lon": 86.8192348,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "https://x.com/danielmazur/status/2117477702257320412"
+  }
+},
+{
+  "type": "node",
+  "id": 14344895882,
+  "lat": 27.9576651,
+  "lon": 86.8129020,
+  "tags": {
+    "aeroway": "helipad",
+    "source": "https://www.facebook.com/photo/?fbid=10227286264761538&set=a.10203145345373641",
+    "surface": "unpaved"
+  }
+},
+{
+  "type": "node",
+  "id": 14345102648,
+  "lat": 27.8938795,
+  "lon": 86.8188238,
+  "tags": {
+    "aeroway": "helipad",
+    "note": "Not sure which of the two Helipads are in operation."
+  }
+}
+
+  ]
+}

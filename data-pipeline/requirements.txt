@@ -1,0 +1,12 @@
+# Python Geospatial Pipeline Dependencies
+# Core validation, SQLite/FTS5/R-Tree packaging, PMTiles/MBTiles helpers, and tests.
+# Note: build_nepal_layers.py uses geopandas/shapely when available and includes a strict
+# zero-dependency pure-Python RFC-7946 + topology validator fallback so it runs cleanly
+# both inside the GDAL Docker container and natively on Android aarch64 VSCodroid.
+geopandas>=1.0.1
+shapely>=2.0.6
+pyproj>=3.7.0
+numpy>=2.0.0
+jsonschema>=4.23.0
+pytest>=8.3.0
+requests>=2.32.0
